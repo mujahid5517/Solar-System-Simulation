@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Simulation - Java Applet</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #1a1a1a;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        .info {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #2a2a2a;
+            border-radius: 10px;
+            text-align: left;
+        }
+        .warning {
+            background-color: #4a3020;
+            padding: 15px;
+            border-left: 4px solid #ff9800;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<h1>Solar System Simulation</h1>
+
+<div class="info">
+    <div class="warning">
+        <strong>⚠️ Important:</strong> Java Applets are deprecated and no longer supported by modern browsers.
+        To run this applet, you'll need to use an older Java version with appletviewer or a legacy browser with Java plugin support.
+    </div>
+
+    <h3>How to Run:</h3>
+    <ol>
+        <li>Compile: <code>javac SolarSystemApplet.java</code></li>
+        <li>Run with appletviewer: <code>appletviewer index.html</code></li>
+    </ol>
+
+    <h3>Features:</h3>
+    <ul>
+        <li>Realistic orbital mechanics with all 9 celestial bodies</li>
+        <li>Planet images (textured spheres)</li>
+        <li>Interactive zoom (mouse wheel)</li>
+        <li>Pan view (click and drag)</li>
+        <li>Play/Pause simulation</li>
+        <li>Adjustable speed control</li>
+        <li>Toggle trails on/off</li>
+        <li>Distance measurement tool</li>
+        <li>Auto-fit view and center on Sun</li>
+    </ul>
+
+    <h3>Controls:</h3>
+    <ul>
+        <li><strong>Left-click:</strong> Select planets to measure distance</li>
+        <li><strong>Right-click:</strong> Deselect planets</li>
+        <li><strong>Drag:</strong> Pan the view</li>
+        <li><strong>Mouse wheel:</strong> Zoom in/out</li>
+    </ul>
+</div>
+
+<applet code="SolarSystem.class" width="1000" height="700">
+    <param name="permissions" value="sandbox">
+    Your browser does not support Java Applets.
+</applet>
+
+</body>
+</html>
